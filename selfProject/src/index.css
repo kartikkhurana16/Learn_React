@@ -1,0 +1,26 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  background-color: #F5F5F5;
+}
+a{
+  text-decoration: none;
+
+}
+.btn{
+  background-color:transparent;
+  font-weight: 600;
+  color: #F5F5F5;
+  /* margin-left: 10px; */
+  padding: 10px 5px;
+  border:none ;
+  font-size :16px;
+  cursor:pointer;
+}
+.btn:hover{
+  color:rgb(79, 184, 220) ;
+}

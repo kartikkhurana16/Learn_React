@@ -1,0 +1,14 @@
+.box{
+  margin: 0;
+  width: 500px;
+  height: 200px;
+  border:2px solid black;
+
+}
+body{
+   margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;  
+}

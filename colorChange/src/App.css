@@ -1,0 +1,12 @@
+.input{
+  width: 200px;
+  height: 30px;
+  padding: 5px;
+  margin: 20px 0  0 100px;
+  /* margin-left: 100px; */
+}
+.button{
+  width: 100px;
+  height: 30px;
+
+}
